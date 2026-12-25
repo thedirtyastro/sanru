@@ -7,6 +7,8 @@ A modern, responsive landing page built with Next.js, TypeScript, and Tailwind C
 First, install the dependencies:
 
 ```bash
+git clone https://github.com/thedirtyastro/sanru.git
+cd sanru
 pnpm install
 ```
 
@@ -20,9 +22,9 @@ Open [http://localhost:3000](http://localhost:3000) with your browser to see the
 
 ## Project Structure
 
-- `app/` - Next.js app directory with pages and layouts
-- `components/` - React components for different sections
-- `public/` - Static assets
+- `app/page.tsx` - Home page
+- `app/projects/` - Project list and a page for each project
+- `components/` - Navigation, hero, about, services, portfolio, testimonials, call to action and footer
 
 ## Features
 
@@ -34,7 +36,7 @@ Open [http://localhost:3000](http://localhost:3000) with your browser to see the
 
 ## Build
 
-To create a production build:
+To create a production build (this needs internet access to download fonts from Google):
 
 ```bash
 pnpm build
@@ -45,4 +47,3 @@ To start the production server:
 ```bash
 pnpm start
 ```
-
